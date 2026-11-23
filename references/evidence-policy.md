@@ -18,7 +18,7 @@
 
 ## 二、核对模板的使用位置
 
-正式成品的模板与生成器按 [Design 文件设计](../../Luz-Design/references/file-design.html) 和 [模板库](../../Luz-Design/references/template-library.json) 选择。Crawl 只核对 `coverage.applies_to` 与实际的 `template_library.py select` 回执是否一致。联网结论页另用 Design 阅读页生成，由 Crawl 记录实际模板哈希。界面参考与组件来源、版权及浏览器验证按 [Design 组件复用](../../Luz-Design/references/component-reuse.md) 执行。
+正式成品的模板与生成器按 [Design 文件设计](../../Luz-Design/references/file-design.html) 和 [模板库](../../Luz-Design/references/template-library.json) 选择。Crawl 只核对 `coverage.applies_to` 与实际的 `template_library.py select` 回执是否一致。联网结论页另用 Design 阅读页生成，由 Crawl 记录实际模板哈希。界面参考与组件来源、版权及浏览器验证按 [Design 组件复用](../../Luz-Design/docs/workflow/component-reuse.md) 执行。
 
 ## 三、先有依据表，后有正文、界面与代码
 
@@ -51,7 +51,7 @@
 
 - 同一机构不能换名字或域名凑成多个主体；关键数字、业务规则和高影响的技术断言优先用两个独立的一手来源互相核对。规范或接口只有一个权威发布方时写明这一点，用实际版本、原文条款和可执行验证核对，不伪造第二来源。
 - 事实、参考做法、用户已确认的规则、本次推导的决定和尚未核实的内容分开写。演示数据、离线夹具和假设只用于明确标记的测试或演示，不进事实、研究和验收结论。
-- 文档里怎么引用、HTML 与 PDF 成品怎么检查、界面参考的看图与操作证据，按 Design 的 [document-evidence.md](../../Luz-Design/references/document-evidence.md)。来源引用属于内容依据，不因“客户不看来源”而删掉。
+- 文档里怎么引用、HTML 与 PDF 成品怎么检查、界面参考的看图与操作证据，按 Design 的 [document-evidence.md](../../Luz-Design/docs/workflow/document-evidence.md)。来源引用属于内容依据，不因“客户不看来源”而删掉。
 
 ## 四、完成条件与检查的边界
 

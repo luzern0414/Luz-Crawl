@@ -11,7 +11,7 @@ description: 按用户意图检索、阅读指定网页、开展深入调研，�
 
 商业项目首次范围确认由 System 调用 `crawl_preflight.py run --session <状态根> --caller luz-system --stage scope --research search --query <检索词> --topic <业务问题>`。在同一记录读原文、conclude、check，供需求说明和系统方案同批使用。两份文件的客户事实取自原始资料，外部依据注明适用条件。
 
-按[依据政策](references/evidence-policy.md)和[前置记录](references/preflight.md)选 `local`、指定网址、`search` 或 `deep`。有项目上下文读[项目流程](../Luz-Project/references/skill-architecture.md)。输出正式文档按[成品验收](../Luz-Design/references/document-evidence.md)复核。调研与检索报告采用 [Design 通用文档模板](../Luz-Design/references/design/documents.md#通用文档模板)。
+按[依据政策](references/evidence-policy.md)和[前置记录](references/preflight.md)选 `local`、指定网址、`search` 或 `deep`。有项目上下文读[项目流程](../Luz-Project/references/skill-architecture.md)。输出正式文档按[成品验收](../Luz-Design/docs/workflow/document-evidence.md)复核。调研与检索报告采用 [Design 通用文档模板](../Luz-Design/docs/design/documents.md#通用文档模板)。
 
 1. 本地模式按需记录依据并 `check`。联网运行 `node scripts/luz-crawl.mjs doctor` 后，`begin "主题" --out <输出根> --new` 建任务。之后每条命令带 `--out <任务目录>`，同一需求共用任务目录。
 2. 规划时用 `experience --query "关键词"` 查经验。同一轮关键词和原文网址用一次 `run --compact` 提交，多条分别传 `--query`、`--url`。直接采集用 `batch --file <计划> --compact`，单条用 `search <入口> "关键词" --read N --compact`。独立站点默认 6 路并发，结束后一次返回计数与归档位置。搜索数量与终止条件见[依据政策](references/evidence-policy.md)和[调研规程](references/research-diligence.md)。
