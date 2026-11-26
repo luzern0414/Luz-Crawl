@@ -57,7 +57,7 @@ def site_key(url):
         path = [part for part in parts.path.split("/") if part]
         if len(path) >= 2 and path[0].lower() not in {"features", "topics", "collections", "orgs", "settings", "login", "signup"}:
             return path[0].lower() + ".github-owner"
-    domain = ".".join(labels[-3:]) if ".".join(labels[-2:]) in {"co.uk", "com.cn", "org.cn", "com.au", "co.jp"} else ".".join(labels[-2:])
+    domain = ".".join(labels[-3:]) if ".".join(labels[-2:]) in {"co.uk", "com.cn", "edu.cn", "org.cn", "com.au", "co.jp"} else ".".join(labels[-2:])
     return {"claude.com": "anthropic.com", "chatgpt.com": "openai.com"}.get(domain, domain)
 
 

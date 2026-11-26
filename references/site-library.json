@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-20T15:01:51.247Z",
+  "updated_at": "2026-11-26T03:54:21.557Z",
   "description": "可扩展公开网站入口库。probe 仅记录历史派发状态；completed 不代表数据已验收。verification 分别表示单次样本的页面、搜索、详情、统计和媒体验收，默认 untested。入口可失效，执行前仍须观察原站并补充新站。",
   "verification_states": [
     "verified",
@@ -273,17 +273,17 @@
       "url": "https://www.qcc.com/",
       "kind": "company_registry",
       "probe": {
-        "status": "visited",
-        "observations": 1,
-        "observed_at": "2026-10-25T10:50:02.174Z",
+        "status": "completed",
+        "observations": 3,
+        "observed_at": "2026-11-26T02:33:33.871Z",
         "last_action_status": "blocked",
         "last_stop_reason": "login_required",
-        "last_text_chars": 542
+        "last_text_chars": 543
       },
       "verification": {
         "page": "verified",
         "search": "blocked",
-        "detail": "untested",
+        "detail": "blocked",
         "statistics": "untested",
         "media": "untested"
       },
@@ -3629,11 +3629,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 2,
-        "observed_at": "2026-10-29T07:56:00.960Z",
+        "observations": 3,
+        "observed_at": "2026-11-23T03:13:28.385Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 3211
+        "last_text_chars": 204
       },
       "verification": {
         "page": "untested",
@@ -4097,11 +4097,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 35,
-        "observed_at": "2026-11-20T08:43:45.390Z",
+        "observations": 48,
+        "observed_at": "2026-11-26T03:54:21.557Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 6397
+        "last_text_chars": 5679
       },
       "verification": {
         "page": "untested",
@@ -4776,16 +4776,16 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 1,
-        "observed_at": "2026-10-25T11:41:45.277Z",
-        "last_action_status": "completed",
-        "last_stop_reason": "browser_actions_complete",
-        "last_text_chars": 1181
+        "observations": 2,
+        "observed_at": "2026-11-23T04:05:20.444Z",
+        "last_action_status": "partial",
+        "last_stop_reason": "scroll_budget",
+        "last_text_chars": 1214
       },
       "verification": {
         "page": "untested",
         "search": "untested",
-        "detail": "untested",
+        "detail": "partial",
         "statistics": "untested",
         "media": "untested"
       }
@@ -5000,16 +5000,16 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 1,
-        "observed_at": "2026-10-25T11:43:50.336Z",
-        "last_action_status": "completed",
-        "last_stop_reason": "browser_actions_complete",
-        "last_text_chars": 2493
+        "observations": 2,
+        "observed_at": "2026-11-23T04:08:36.284Z",
+        "last_action_status": "captured",
+        "last_stop_reason": "stable_after_2_scrolls",
+        "last_text_chars": 28
       },
       "verification": {
         "page": "untested",
         "search": "untested",
-        "detail": "untested",
+        "detail": "verified",
         "statistics": "untested",
         "media": "untested"
       }
@@ -5223,17 +5223,17 @@
         "UI"
       ],
       "probe": {
-        "status": "failed",
-        "observations": 1,
-        "observed_at": "2026-10-25T11:44:58.981Z",
-        "last_action_status": "failed",
-        "last_stop_reason": "operation_failed",
-        "last_text_chars": 0
+        "status": "completed",
+        "observations": 3,
+        "observed_at": "2026-11-24T12:40:53.424Z",
+        "last_action_status": "awaiting_user",
+        "last_stop_reason": "verification_required",
+        "last_text_chars": 63
       },
       "verification": {
         "page": "untested",
         "search": "untested",
-        "detail": "untested",
+        "detail": "blocked",
         "statistics": "untested",
         "media": "untested"
       }
@@ -5460,11 +5460,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 160,
-        "observed_at": "2026-11-20T14:37:55.165Z",
+        "observations": 170,
+        "observed_at": "2026-11-23T01:35:09.691Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 758
+        "last_text_chars": 30360
       },
       "verification": {
         "page": "verified",
@@ -5599,11 +5599,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 107,
-        "observed_at": "2026-11-18T10:04:11.100Z",
+        "observations": 111,
+        "observed_at": "2026-11-25T03:15:52.115Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 5704
+        "last_text_chars": 8344
       },
       "verification": {
         "page": "verified",
@@ -5627,11 +5627,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 80,
-        "observed_at": "2026-11-20T15:01:51.247Z",
+        "observations": 137,
+        "observed_at": "2026-11-25T03:08:39.782Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 14028
+        "last_text_chars": 15021
       },
       "verification": {
         "page": "verified",
@@ -5681,11 +5681,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 34,
-        "observed_at": "2026-11-18T15:15:23.611Z",
+        "observations": 39,
+        "observed_at": "2026-11-22T18:51:47.987Z",
         "last_action_status": "partial",
         "last_stop_reason": "scroll_budget",
-        "last_text_chars": 6801
+        "last_text_chars": 3796
       },
       "verification": {
         "page": "partial",
@@ -5791,11 +5791,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 71,
-        "observed_at": "2026-11-16T16:31:56.849Z",
-        "last_action_status": "captured",
-        "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 395
+        "observations": 72,
+        "observed_at": "2026-11-24T09:18:51.406Z",
+        "last_action_status": "partial",
+        "last_stop_reason": "scroll_budget",
+        "last_text_chars": 3109
       },
       "verification": {
         "page": "untested",
@@ -9518,11 +9518,11 @@
       "discovered_from": "开源项目检索补充入口",
       "probe": {
         "status": "completed",
-        "observations": 533,
-        "observed_at": "2026-11-20T12:03:36.607Z",
-        "last_action_status": "captured",
-        "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 1242
+        "observations": 681,
+        "observed_at": "2026-11-26T03:37:03.124Z",
+        "last_action_status": "partial",
+        "last_stop_reason": "scroll_budget",
+        "last_text_chars": 4872
       }
     },
     {
@@ -9558,11 +9558,11 @@
       "discovered_from": "用户提供入口",
       "probe": {
         "status": "completed",
-        "observations": 1,
-        "observed_at": "2026-11-18T03:40:50.942Z",
+        "observations": 4,
+        "observed_at": "2026-11-23T06:18:05.038Z",
         "last_action_status": "partial",
         "last_stop_reason": "scroll_budget",
-        "last_text_chars": 4143
+        "last_text_chars": 0
       }
     },
     {

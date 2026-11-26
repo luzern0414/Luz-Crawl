@@ -22,7 +22,7 @@ test('skill instructions describe social search routes and evidence rules', asyn
 test('the skill groups multi-query requests and points to full evidence after one receipt', async () => {
   const [skill, workflows, preflight] = await Promise.all(['SKILL.md', 'references/workflows.md', 'references/preflight.md']
     .map(file => fs.readFile(path.join(root, file), 'utf8')));
-  assert.match(skill, /一次 `run(?: --compact)?`.*`--query`.*`--url`/);
+  assert.match(skill, /一次 `crawl_preflight\.py run`.*`--query`.*`--url`/);
   assert.match(workflows, /batch --file .*--compact/);
   assert.match(workflows, /batch_file/);
   assert.match(preflight, /一份结果.*批次归档/);

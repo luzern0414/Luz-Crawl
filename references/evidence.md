@@ -10,6 +10,8 @@
 
 每个任务自动生成总结页 `序号-主题.html`。`begin` 建任务时写出，批量采集在整批完成后更新一次，`summary` 可随时重建。search、capture、batch、browser 的结果分别保存为 JSON，放在任务的 `raw/` 里。`batch --compact` 从返回的 `batch_file` 可追溯到每条搜索或采集路线。
 
+用 `experience --query` 只读反查经验。`experience --compact` 是独立维护命令，会合并共享观察并移除超过保留上限的旧事件。
+
 每个页面存档的文件直接放在“四位序号_标题”文件夹（如 `0001_页面标题`）：content.json（正文与字段）、manifest.json、identity.json、snapshots/（每轮滚动的 JSON 与 HTML）、page.png（截图）、media/（已下载媒体）和页面 html。manifest.json 的文件路径相对该文件夹；记录规范 URL、实际 URL、请求 URL、平台、路线、状态、停止原因、正文范围、媒体统计、`captured_at`、`extractor_version` 和每个文件的 SHA-256。verify 只检查本地文件与记录一致，不证明网页真实性或内容完整。引用字段与来源评估见 [research-method.md](research-method.md)。
 
 ## 与 WARC 的关系

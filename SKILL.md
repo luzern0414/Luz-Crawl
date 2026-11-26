@@ -14,7 +14,7 @@ description: 按用户意图检索、阅读指定网页、开展深入调研，�
 按[依据政策](references/evidence-policy.md)和[前置记录](references/preflight.md)选 `local`、指定网址、`search` 或 `deep`。有项目上下文读[项目流程](../Luz-Project/references/skill-architecture.md)。输出正式文档按[成品验收](../Luz-Design/docs/workflow/document-evidence.md)复核。调研与检索报告采用 [Design 通用文档模板](../Luz-Design/docs/design/documents.md#通用文档模板)。
 
 1. 本地模式按需记录依据并 `check`。联网运行 `node scripts/luz-crawl.mjs doctor` 后，`begin "主题" --out <输出根> --new` 建任务。之后每条命令带 `--out <任务目录>`，同一需求共用任务目录。
-2. 规划时用 `experience --query "关键词"` 查经验。同一轮关键词和原文网址用一次 `run --compact` 提交，多条分别传 `--query`、`--url`。直接采集用 `batch --file <计划> --compact`，单条用 `search <入口> "关键词" --read N --compact`。独立站点默认 6 路并发，结束后一次返回计数与归档位置。搜索数量与终止条件见[依据政策](references/evidence-policy.md)和[调研规程](references/research-diligence.md)。
+2. 规划时用 `experience --query "关键词"` 查经验。同一轮关键词和原文网址用一次 `crawl_preflight.py run` 提交，多条分别传 `--query`、`--url`。直接采集用 `luz-crawl.mjs batch --file <计划> --compact`，单条用 `luz-crawl.mjs search <入口> "关键词" --read N --compact`。独立站点默认 6 路并发，结束后一次返回计数与归档位置。搜索数量与终止条件见[依据政策](references/evidence-policy.md)和[调研规程](references/research-diligence.md)。
 3. `--read 0` 只收集候选链接。需要读原页、正文或图片时，把去重后的目标网址提交给本技能读取。评论只代表已加载的条目。正式联网阶段走 `run`、阅读、`conclude`、`check`，每阶段各自登记。
 4. `summary <任务目录>` 汇总。在汇总成功后按[归档规则](references/evidence.md)清理可重建的下载缓存。实际搜索会记录关键词、入口、可读来源和限制，用 `note` 沉淀本次确认能复用的经验，再用不同措辞反查。
 

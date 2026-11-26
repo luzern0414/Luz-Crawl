@@ -206,7 +206,13 @@ async function execute(values, positionals) {
     process.exitCode = result.ready ? 0 : 2; return;
   }
   if (command === 'experience') {
-    if (values.compact) { print(await lzCompactEvents(true)); return; }
+    if (values.compact) {
+      if (values.query !== undefined || values.file || values.platform || values.category) {
+        throw new Error('experience --compact can remove stored observations and cannot be combined with a lookup.');
+      }
+      print(await lzCompactEvents(true));
+      return;
+    }
     if (!values.file) { print(await lookupExperience(values.query || '', values.platform, values.category)); return; }
     if (values.query || values.platform) throw new Error('Use --file or --query/--platform for experience.');
     const requests = JSON.parse((await fs.readFile(path.resolve(values.file), 'utf8')).replace(/^\uFEFF/, ''));

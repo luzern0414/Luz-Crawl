@@ -285,6 +285,12 @@ class AppendResearchTests(unittest.TestCase):
 
 
 class HostedPublisherTests(unittest.TestCase):
+    def test_chinese_universities_are_grouped_by_school(self):
+        from evidence_policy import site_key
+        self.assertEqual(site_key("https://www.env.tsinghua.edu.cn/a"), "tsinghua.edu.cn")
+        self.assertEqual(site_key("https://vi.tsinghua.edu.cn/b"), "tsinghua.edu.cn")
+        self.assertEqual(site_key("https://vi.xjtu.edu.cn/c"), "xjtu.edu.cn")
+
     def test_hosted_repositories_are_grouped_by_owner_not_hosting_provider(self):
         from evidence_policy import site_key
         self.assertNotEqual(site_key("https://awslabs.github.io/atlas"), site_key("https://openai.github.io/guardrails"))

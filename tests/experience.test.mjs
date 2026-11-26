@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { lzNote, lzNotes, lzNotesList, lzNotesCheck } from '../lib/notes.mjs';
 import { createTaskArchive, findExperience, recordExperience } from '../lib/archive.mjs';
 import { lzScope } from '../lib/scope.mjs';
@@ -11,6 +13,22 @@ import { siteObservations } from '../lib/site-library.mjs';
 const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'luz-experience-'));
 process.env.LUZ_CRAWL_STATE = temp;
 test.after(() => fs.rm(temp, { recursive: true, force: true }));
+
+test('a lookup combined with compaction is rejected before touching observations', async () => {
+  const state = path.join(temp, 'mixed-experience-options');
+  const events = path.join(state, 'events');
+  await fs.mkdir(events, { recursive: true });
+  const file = path.join(events, 'observation.json');
+  const observation = JSON.stringify({ platform: 'web', url: 'https://example.com/', query: 'archive' });
+  await fs.writeFile(file, observation);
+  const cli = fileURLToPath(new URL('../scripts/luz-crawl.mjs', import.meta.url));
+  const result = spawnSync(process.execPath, [cli, 'experience', '--query', 'archive', '--compact'], {
+    env: { ...process.env, LUZ_CRAWL_STATE: state }, encoding: 'utf8',
+  });
+  assert.equal(result.status, 1);
+  assert.match(JSON.parse(result.stdout).error, /cannot be combined with a lookup/);
+  assert.equal(await fs.readFile(file, 'utf8'), observation);
+});
 
 test('overlapping search completions retain distinct sites and concurrent note confirmations', async () => {
   const folder = await createTaskArchive(path.join(temp, 'concurrent-output'), 'concurrent evidence', {newTask:true,threadId:null});
