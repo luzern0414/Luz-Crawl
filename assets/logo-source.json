@@ -1,0 +1,11 @@
+{
+  "source": "Luz-Design/kit/assets/icon-templates/catalog.json",
+  "key": "original-open-folio",
+  "label": "知页",
+  "use": "网页阅读与知识采集",
+  "color": "#5E6AD2",
+  "color_reference": "site-linear",
+  "rules": "Luz-Design docs/design/hard-rules.md 浏览器图标与品牌标识",
+  "generator": "scripts/build_icons.py",
+  "changes": "仅将无障碍标题改为 LuzCrawl，图形和颜色沿用原创标识资源"
+}

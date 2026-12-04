@@ -1,0 +1,11 @@
+LuzCrawl browser extension bundles OpenCLI Browser Bridge 1.0.24.
+Upstream: https://github.com/jackwener/opencli
+License: Apache-2.0 (see LICENSE).
+Local modifications: extension display name, popup/help, Luz-Design original-open-folio solid transparent logo and derived PNG icons, saved output directory preferences and their dedicated daemon command, visible labels and final-conclusion retention documentation.
+The upstream protocol, security checks and browser permission model are retained.
+
+LuzCrawl 3.7.0 adds document-bound element refs, tab-owned child CDP sessions,
+native hover/pointer dragging and explicit local file-input selection.
+The interaction design was informed by vercel-labs/agent-browser v0.45.0
+(commit f0a98351ec920bd826b22c98dacf8414f04b9832, Apache-2.0).
+This is a LuzCrawl implementation; no agent-browser executable is bundled or invoked.
