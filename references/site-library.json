@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:54:27.614Z",
+  "updated_at": "2026-12-05T00:54:43.597Z",
   "description": "可扩展公开网站入口库。probe 仅记录历史派发状态；completed 不代表数据已验收。verification 分别表示单次样本的页面、搜索、详情、统计和媒体验收，默认 untested。入口可失效，执行前仍须观察原站并补充新站。",
   "verification_states": [
     "verified",
@@ -4097,11 +4097,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 62,
-        "observed_at": "2026-12-04T01:34:16.451Z",
+        "observations": 75,
+        "observed_at": "2026-12-05T00:54:43.597Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 81
+        "last_text_chars": 686
       },
       "verification": {
         "page": "untested",
@@ -5599,11 +5599,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 125,
-        "observed_at": "2026-12-04T01:14:59.577Z",
+        "observations": 129,
+        "observed_at": "2026-12-04T13:51:06.143Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 6416
+        "last_text_chars": 7561
       },
       "verification": {
         "page": "verified",
@@ -5627,11 +5627,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 151,
-        "observed_at": "2026-12-02T15:03:12.107Z",
+        "observations": 152,
+        "observed_at": "2026-12-04T09:12:17.151Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 11595
+        "last_text_chars": 15021
       },
       "verification": {
         "page": "verified",
@@ -5681,11 +5681,11 @@
       ],
       "probe": {
         "status": "completed",
-        "observations": 43,
-        "observed_at": "2026-12-02T13:26:13.400Z",
-        "last_action_status": "awaiting_user",
+        "observations": 44,
+        "observed_at": "2026-12-04T09:12:17.151Z",
+        "last_action_status": "partial",
         "last_stop_reason": "scroll_budget",
-        "last_text_chars": 8866
+        "last_text_chars": 7182
       },
       "verification": {
         "page": "partial",
@@ -9518,11 +9518,11 @@
       "discovered_from": "开源项目检索补充入口",
       "probe": {
         "status": "completed",
-        "observations": 1056,
-        "observed_at": "2026-12-04T02:54:27.614Z",
-        "last_action_status": "captured",
-        "last_stop_reason": "repository_dom_complete",
-        "last_text_chars": 2183
+        "observations": 1261,
+        "observed_at": "2026-12-05T00:37:46.436Z",
+        "last_action_status": "partial",
+        "last_stop_reason": "scroll_budget",
+        "last_text_chars": 217
       }
     },
     {
@@ -9558,9 +9558,9 @@
       "discovered_from": "用户提供入口",
       "probe": {
         "status": "completed",
-        "observations": 20,
-        "observed_at": "2026-12-01T09:55:38.158Z",
-        "last_action_status": "captured",
+        "observations": 45,
+        "observed_at": "2026-12-05T00:15:01.043Z",
+        "last_action_status": "partial",
         "last_stop_reason": "scroll_budget",
         "last_text_chars": 0
       }
@@ -9650,11 +9650,11 @@
       "discovered_from": "开源项目检索补充入口",
       "probe": {
         "status": "completed",
-        "observations": 12,
-        "observed_at": "2026-11-29T15:15:42.262Z",
+        "observations": 14,
+        "observed_at": "2026-12-04T17:34:32.853Z",
         "last_action_status": "captured",
-        "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 2116
+        "last_stop_reason": "scroll_budget",
+        "last_text_chars": 0
       }
     },
     {
@@ -9684,11 +9684,11 @@
       "discovered_from": "开源项目检索补充入口",
       "probe": {
         "status": "completed",
-        "observations": 18,
-        "observed_at": "2026-12-02T13:35:50.791Z",
+        "observations": 19,
+        "observed_at": "2026-12-04T13:35:26.341Z",
         "last_action_status": "captured",
         "last_stop_reason": "stable_after_2_scrolls",
-        "last_text_chars": 8768
+        "last_text_chars": 12557
       }
     },
     {
